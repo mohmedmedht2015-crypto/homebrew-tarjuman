@@ -1,6 +1,6 @@
 cask "tarjuman" do
-  version "1.3.1"
-  sha256 "d40604a6b753e721acc22130f1199d4a722e6b2731dd3556c495bf8fe7679d18"
+  version "1.4"
+  sha256 "bbf7fa71af947e95b763542ac16eea2895258931cbd8368e9c27273614e5d6df"
 
   url "https://github.com/mohmedmedht2015-crypto/Tarjuman/releases/download/v#{version}/Tarjuman.zip"
   name "Tarjuman"
